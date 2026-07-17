@@ -2,6 +2,8 @@
 
 Simple project for translating files and whole directories via local LLMs
 
+In sake of performance, translator exclude code and LaTeX blocks (\`\`\` and $$). LLM will translate text only outside them, and then program will insert those blocks back to the translated text  
+
 ## Usage
 
 Firstly install requirements (only ollama and local module)
